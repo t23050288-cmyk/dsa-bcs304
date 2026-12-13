@@ -61,3 +61,10 @@ Sets with no common element. Operations: **Union** and **Find**. **Weighted unio
 
 ### One-line revision
 Tree = hierarchy. Binary = max 2 children. BST = left < node < right. Inorder of BST = sorted. Thread = NULL pointer reused. Forest to binary tree = first child left, sibling right. Selection tree merges runs. Collapsing find is faster than simple find.
+
+## Extra terms
+- **Extended binary tree (2-tree):** NULL links replaced by square external nodes, so every internal node has two children. External nodes = internal nodes + 1.
+- **NULL links:** a binary tree with n nodes has **n + 1** NULL links, reused as **threads** in a threaded tree.
+- **Left child, right sibling:** a general tree stored with only two pointers per node. Rotate it 45 degrees to get a binary tree.
+- **Iterative inorder:** push left nodes on a stack, pop and print, go right.
+- **Satisfiability:** is there a true/false assignment that makes a formula true. Try all 2^n, evaluate in postorder.

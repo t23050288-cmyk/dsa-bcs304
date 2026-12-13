@@ -60,3 +60,5 @@ Every PYQ of the 8 papers that belongs to Module 4 (Trees, Binary Search Trees),
 | Model Paper | Q.08c Disjoint sets, weighted union, simple and collapsing find | 6 | 06-Forests-Selection-Trees-Disjoint-Sets §6.8 |
 
 **Syllabus topic with no PYQ:** *Counting binary trees* is in the syllabus and is answered in 05-Binary-Search-Trees §5.7. **Properties of binary trees** are in 01-Tree-Terminology §1.3.
+
+**Extra topics (from the textbook chapter, can come as short notes):** extended binary trees, n + 1 NULL links, list / left child right sibling / degree-two representation of general trees, iterative inorder, inserting into a threaded tree and the satisfiability problem are all answered in `08-Extra-Tree-Topics.md`. Complete C program: `programs/TreeExtras.c`.
