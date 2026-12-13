@@ -91,6 +91,51 @@ addition using linked lists, sparse matrix linked representation, doubly
 linked lists, circular linked lists. All 9 programs compiled and run with
 verified output before being added.
 
+### Module 4 - Trees, Binary Trees, Threaded Trees and Binary Search Trees
+
+| Format | Where |
+|---|---|
+| **Question-Answer** (by paper, only the Module 4 questions of each paper) | [Module4-Question-Answers/](Module4-Question-Answers/) - 8 files, one per paper |
+| **Topic-organized** (by syllabus topic, with question-mapping index) | [Module4-Trees/](Module4-Trees/) - 8 files + `programs/` |
+| **Definitions Cheat Sheet** | [Module4-Definitions-CheatSheet.md](Module4-Definitions-CheatSheet.md) |
+
+Topic files: [01-Tree-Terminology-Binary-Trees-Properties.md](Module4-Trees/01-Tree-Terminology-Binary-Trees-Properties.md) .
+[02-Binary-Tree-Representation.md](Module4-Trees/02-Binary-Tree-Representation.md) .
+[03-Binary-Tree-Traversals.md](Module4-Trees/03-Binary-Tree-Traversals.md) .
+[04-Threaded-Binary-Trees.md](Module4-Trees/04-Threaded-Binary-Trees.md) .
+[05-Binary-Search-Trees.md](Module4-Trees/05-Binary-Search-Trees.md) .
+[06-Forests-Selection-Trees-Disjoint-Sets.md](Module4-Trees/06-Forests-Selection-Trees-Disjoint-Sets.md) .
+[07-Question-Mapping-Index.md](Module4-Trees/07-Question-Mapping-Index.md) .
+[08-Extra-Tree-Topics.md](Module4-Trees/08-Extra-Tree-Topics.md)
+
+Covers: tree terminology, binary tree properties, full and complete trees, array and linked
+representation, all four traversals with recursive C functions, threaded binary trees, binary
+search tree insert, search and delete, counting binary trees, forests to binary trees,
+selection trees, disjoint sets with weighted union and collapsing find, extended binary trees,
+iterative inorder and threaded insertion. Every traversal, BST, forest and winner-tree result
+was computed by code and cross-checked.
+
+### Module 5 - Graphs, Hashing and Priority Queues
+
+| Format | Where |
+|---|---|
+| **Question-Answer** (by paper, only the Module 5 questions of each paper) | [Module5-Question-Answers/](Module5-Question-Answers/) - 8 files, one per paper |
+| **Topic-organized** (by syllabus topic, with question-mapping index) | [Module5-Graphs-Hashing-PQ/](Module5-Graphs-Hashing-PQ/) - 6 files + `programs/` |
+| **Definitions Cheat Sheet** | [Module5-Definitions-CheatSheet.md](Module5-Definitions-CheatSheet.md) |
+
+Topic files: [01-Graph-ADT-Terminology-Representation.md](Module5-Graphs-Hashing-PQ/01-Graph-ADT-Terminology-Representation.md) .
+[02-Elementary-Graph-Operations-BFS-DFS.md](Module5-Graphs-Hashing-PQ/02-Elementary-Graph-Operations-BFS-DFS.md) .
+[03-Hashing-Functions-Collision-Static-Dynamic.md](Module5-Graphs-Hashing-PQ/03-Hashing-Functions-Collision-Static-Dynamic.md) .
+[04-Priority-Queues-Leftist-Trees.md](Module5-Graphs-Hashing-PQ/04-Priority-Queues-Leftist-Trees.md) .
+[05-Optimal-Binary-Search-Tree.md](Module5-Graphs-Hashing-PQ/05-Optimal-Binary-Search-Tree.md) .
+[06-Question-Mapping-Index.md](Module5-Graphs-Hashing-PQ/06-Question-Mapping-Index.md)
+
+Covers: graph terminology, graph ADT, adjacency matrix and list, graph versus tree, BFS and DFS
+with C functions, hash functions, collision, linear probing, chaining, static and dynamic
+(extendible) hashing, priority queues and max heap, double ended priority queue, leftist trees
+(HBLT, WBLT, meld), optimal binary search tree. Linear probing tables, BFS and DFS orders,
+leftist melds and optimal BST costs were all computed by code and cross-checked.
+
 ### DSA Assignment 1 (college assignment, 10 questions, Module 1 to 2.5)
 
 | File | Covers |
@@ -107,4 +152,4 @@ verified output before being added.
 - The **Cheat Sheet** is the fastest pre-exam skim — every term's definition in
   one place, with a one-line summary table at the end for quick recall.
 
-More modules will be added here as they're prepared.
+All five modules are complete.
